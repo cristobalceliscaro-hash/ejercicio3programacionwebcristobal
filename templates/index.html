@@ -1,9 +1,19 @@
-{% extends "base.html" %}
-{% block title %}Menú Principal{% endblock %}
-{% block content %}
-  <h2>Menú Principal</h2>
-  <div class="menu">
-    <a class="btn" href="{{ url_for('ejercicio1') }}">Ejercicio 1</a>
-    <a class="btn" href="{{ url_for('ejercicio2') }}">Ejercicio 2</a>
-  </div>
-{% endblock %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Menú Principal</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="form-box">
+    <h1>Menú Principal</h1>
+
+    <a href="{{ url_for('ejercicio1') }}" class="btn btn-lila">Ejercicio 1</a>
+    <br><br>
+    <a href="{{ url_for('ejercicio2') }}" class="btn btn-verde">Ejercicio 2</a>
+</div>
+
+</body>
+</html>

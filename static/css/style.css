@@ -1,9 +1,69 @@
-body { font-family: Arial, sans-serif; background:#f6f6f6; color:#222; padding:20px; }
-.container { max-width:800px; margin:0 auto; background:#fff; padding:20px; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.1); }
-header h1 { margin:0 0 10px 0; }
-nav { margin-bottom:10px; }
-.menu { display:flex; gap:10px; margin-top:10px; }
-.btn { display:inline-block; padding:10px 18px; background:#007bff; color:#fff; text-decoration:none; border-radius:6px; }
-.flashes { list-style:none; padding:0; }
-.flashes li.error { color:#721c24; background:#f8d7da; padding:8px; margin:6px 0; border-radius:4px; }
-footer { margin-top:20px; font-size:0.9em; color:#666; }
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    margin: 0;
+    padding: 0;
+}
+
+.form-box {
+    width: 500px;
+    background: white;
+    padding: 40px 50px;
+    margin: 40px auto;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+h1 {
+    margin-bottom: 25px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Entradas */
+label {
+    display: block;
+    margin-top: 18px;
+    font-size: 15px;
+    font-weight: bold;
+    color: #555;
+}
+
+input {
+    width: 90%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+/* Botón base */
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 30px;
+    border: none;
+    color: white !important;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+/* Botón lila */
+.btn-lila {
+    background-color: #9b59b6;
+}
+.btn-lila:hover {
+    background-color: #7d3c98;
+}
+
+/* Botón verde */
+.btn-verde {
+    background-color: #27ae60;
+}
+.btn-verde:hover {
+    background-color: #1e8449;
+}

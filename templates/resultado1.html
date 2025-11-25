@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Resultado compra</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="form-box">
+    <h1>Resultado de la compra</h1>
+
+    <p><strong>Nombre:</strong> {{ nombre }}</p>
+    <p><strong>Total sin descuento:</strong> ${{ total }}</p>
+    <p><strong>Descuento aplicado:</strong> {{ porcentaje_descuento }}% ( ${{ descuento }} )</p>
+    <p><strong>Total a pagar:</strong> ${{ total_final }}</p>
+
+    <br>
+
+    <a href="{{ url_for('ejercicio1') }}" class="btn btn-lila">Volver</a>
+</div>
+
+</body>
+</html>

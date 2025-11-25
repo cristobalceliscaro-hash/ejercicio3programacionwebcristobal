@@ -1,22 +1,29 @@
-{% extends "base.html" %}
-{% block title %}Ejercicio 1{% endblock %}
-{% block content %}
-  <h2>Ejercicio 1: Notas y Asistencia</h2>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cálculo de compras</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
 
-  {% if not resultado %}
-  <form method="post">
-    <label>Nota 1 (10-70): <input type="number" name="nota1" min="10" max="70" step="0.01" required></label><br>
-    <label>Nota 2 (10-70): <input type="number" name="nota2" min="10" max="70" step="0.01" required></label><br>
-    <label>Nota 3 (10-70): <input type="number" name="nota3" min="10" max="70" step="0.01" required></label><br>
-    <label>Asistencia (0-100%): <input type="number" name="asistencia" min="0" max="100" step="0.1" required></label><br>
-    <button type="submit">Enviar</button>
-  </form>
-  {% else %}
-    <h3>Resultados</h3>
-    <p>Notas: {{ nota1 }}, {{ nota2 }}, {{ nota3 }}</p>
-    <p>Asistencia: {{ asistencia }}%</p>
-    <p>Promedio: {{ promedio }}</p>
-    <p>Estado: <strong>{{ estado }}</strong></p>
-    <p><a href="{{ url_for('ejercicio1') }}">Volver</a></p>
-  {% endif %}
-{% endblock %}
+<div class="form-box">
+    <h1>Cálculo de compras</h1>
+
+    <form method="POST">
+
+        <label>Ingresa tu nombre</label>
+        <input type="text" name="nombre" required>
+
+        <label>Ingresa tu edad</label>
+        <input type="number" name="edad" required>
+
+        <label>Ingresa la cantidad de tarros de pintura a comprar</label>
+        <input type="number" name="tarros" required>
+
+        <button type="submit" class="btn btn-lila">Calcular</button>
+    </form>
+</div>
+
+</body>
+</html>
